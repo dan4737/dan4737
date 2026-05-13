@@ -1,6 +1,6 @@
 ## Hi, I'm Stephen 👋🏾
 
-🧠 Data Science and Cybersecurity Graduate Student at St clair College <br/>
+🧠 Data Science and Supply Chain Management Graduate Student at St clair College <br/>
 💻 Software engineer specializing in programmatic integration of AI into existing products<br/>
 👨🏾‍🔧 dedicated to building scalable, reliable, and secure solutions.<br/>
 
